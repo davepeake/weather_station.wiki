@@ -26,8 +26,15 @@ Combined output with the wind speed RJ11 connector - inner connectors
 
 ### Air Temperature
 
+Probably use a freehanging thermistor external to the box such as http://www.ussensor.com/sites/default/files/downloads/USP11491.pdf
+
 ### Barometer
+I2C SMD Barometer - http://www.freescale.com/files/sensors/doc/data_sheet/MPL115A2.pdf $3.29 @ 1
 
 ### Humidity
 
+Si7007 - https://www.silabs.com/Support%20Documents%2fTechnicalDocs%2fSi7007-A20.pdf
+
 ### UV Insolation 
+
+No idea. http://www.vishay.com/docs/84277/veml6070.pdf ?
